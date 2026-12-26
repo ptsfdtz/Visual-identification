@@ -1,3 +1,5 @@
 Facedata
 face_trainer
 backup
+__pycache__/
+*.pyc
